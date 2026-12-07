@@ -1,0 +1,3 @@
+Фото Мелояна — неон-интерфейс (v2, кандидат выпуска)
+Файлы: VERSION.txt, clinic_ui.py, photo_export.py, photo_sorter_app.py, photo_sorter_core.py, photo_sorter_gui.py, sorter_settings.py, update-channel.json, update-public.pem, update_ui.py, updater.py
+Основа: последний проверенный выпуск (КЛКТ v1.2 / Фото v9.2 / Карты: ветка исходников). Ядро и клиент обновлений не изменены.

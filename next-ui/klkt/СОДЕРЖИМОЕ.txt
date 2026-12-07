@@ -1,0 +1,3 @@
+КЛКТ-Вьюер — неон-интерфейс (v2, кандидат выпуска)
+Файлы: cbct_core.py, cbct_gui.py, clinic_ui.py, update-channel.json, update-public.pem, update_ui.py, updater.py
+Основа: последний проверенный выпуск (КЛКТ v1.2 / Фото v9.2 / Карты: ветка исходников). Ядро и клиент обновлений не изменены.
